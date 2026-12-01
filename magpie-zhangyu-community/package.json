@@ -1,0 +1,16 @@
+{
+  "name": "opencode-zhangyu-community-auth",
+  "version": "0.3.4",
+  "description": "Magpie image provider for Zhangyu's community creation wallet",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "src", "browser-extension", "scripts", "test", "README.md", "INSTALL.zh-CN.md", "LICENSE", "install.ps1", "install.cmd", "登录并设为默认.ps1"],
+  "keywords": ["opencode", "opencode-plugin", "magpie-plugin", "zhangyu"],
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "diagnose": "node scripts/diagnose.mjs"
+  },
+  "magpie": { "name": "章鱼社区积分", "maxConcurrency": 1 }
+}
