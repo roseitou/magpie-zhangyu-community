@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "章鱼社区 → Magpie 登录连接",
+  "version": "0.3.2",
+  "description": "经本人单次授权，将章鱼社区当前标签页的会话交给本机 Magpie 社区适配器。",
+  "permissions": ["cookies", "storage"],
+  "host_permissions": ["*://www.zhangyuapi.com/*", "*://zhangyuapi.com/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.mjs", "type": "module" },
+  "content_scripts": [{ "matches": ["https://www.zhangyuapi.com/*"], "js": ["content.js"], "run_at": "document_start", "all_frames": false }]
+}
